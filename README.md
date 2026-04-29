@@ -3,10 +3,10 @@
 Desafío de maquetación + js de Frontend Mentor.
 ## Mobile
 <p align="center">
-  <img src="screenshots/mobile-1.png" alt="Demo de Easybank" width="500">
-  <img src="screenshots/mobile-2.png" alt="Demo de Easybank" width="500">
-  <img src="screenshots/mobile-3.png" alt="Demo de Easybank" width="500">
-  <img src="screenshots/mobile-4.png" alt="Demo de Easybank" width="500">
+  <img src="screenshots/mobile-1.png" alt="Demo de Easybank" width="300">
+  <img src="screenshots/mobile-2.png" alt="Demo de Easybank" width="300">
+  <img src="screenshots/mobile-3.png" alt="Demo de Easybank" width="300">
+  <img src="screenshots/mobile-4.png" alt="Demo de Easybank" width="300">
 </p>
   
 ## Desktop
@@ -31,4 +31,4 @@ Desafío de maquetación + js de Frontend Mentor.
 * Superposición de imágenes en la sección Hero.
 
 
-## 🚀 Podes ver el proyecto: [aca](https://francocam1.github.io/challenge-easybank-landing-page/)
+🚀 Podes ver el proyecto: [aca](https://francocam1.github.io/challenge-easybank-landing-page/)
